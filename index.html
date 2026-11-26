@@ -8,7 +8,7 @@
 			rel="icon"
 			href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23f6f1e7' stroke='%23b8924a'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23b8924a'/%3E%3C/svg%3E"
 		/>
-		<meta name="description" content="دعوة عقد قران عصام وزينب — 5 ديسمبر 2026، مسجد المشير طنطاوي، التجمع الخامس." />
+		<meta name="description" content="دعوة عقد قران عصام وزينب — الجمعة 18 ديسمبر 2026، مسجد الهادي، الخانكة." />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
@@ -196,9 +196,10 @@
 			.hero-date {
 				margin: 0;
 				font-family: "Amiri", serif;
-				letter-spacing: 0.08em;
-				font-size: 20px;
+				letter-spacing: 0.03em;
+				font-size: clamp(16px, 4.4vw, 20px);
 				color: #a97832;
+				white-space: nowrap;
 			}
 
 			.section {
@@ -293,6 +294,27 @@
 			}
 			.secret.long {
 				font-size: 20px;
+			}
+			.secret.day-name {
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				justify-content: center;
+				text-align: center;
+				gap: 2px;
+				line-height: 1;
+			}
+			.secret.day-name span {
+				display: block;
+				width: 100%;
+				text-align: center;
+				line-height: 1;
+			}
+			.secret.day-name span:first-child {
+				font-size: 22px;
+			}
+			.secret.day-name span:last-child {
+				font-size: 30px;
 			}
 			.card canvas {
 				position: absolute;
@@ -544,6 +566,10 @@
 			.send:hover {
 				filter: brightness(1.05);
 			}
+			.send:disabled {
+				opacity: 0.7;
+				cursor: wait;
+			}
 			.form-msg {
 				display: none;
 				margin: 0;
@@ -555,6 +581,10 @@
 			}
 			.form-msg.show {
 				display: block;
+			}
+			.form-msg.error {
+				color: #8a3d2f;
+				background: rgba(168, 72, 56, 0.1);
 			}
 
 			/* Thanks */
@@ -706,7 +736,7 @@
 				<div class="hero-copy">
 					<p class="kicker">عقد قران</p>
 					<h1>عصام <span class="amp">و</span> زينب</h1>
-					<p class="hero-date">5 ديسمبر 2026</p>
+					<p class="hero-date">الجمعة 18 ديسمبر 2026</p>
 				</div>
 			</section>
 
@@ -715,7 +745,7 @@
 				<p class="hint">✦ امسح لإظهار التاريخ ✦</p>
 				<div class="scratches">
 					<figure>
-						<div class="card"><span class="secret">5</span><canvas></canvas></div>
+						<div class="card"><span class="secret day-name"><span>الجمعة</span><span>18</span></span><canvas></canvas></div>
 						<figcaption>اليوم</figcaption>
 					</figure>
 					<figure>
@@ -806,18 +836,18 @@
 
 			<section class="section reveal">
 				<h2>مكان الاحتفال</h2>
-				<p class="lead">مسجد المشير طنطاوي التجمع الخامس - قاعة الفتح</p>
-				<img class="hall" src="assets/WhatsApp_Image_2026-09-18_at_7.16.34_PM.webp" alt="قاعة الفتح" />
+				<p class="lead">مسجد الهادي - الخانكة</p>
+				<img class="hall" src="assets/WhatsApp_Image_2026-09-18_at_7.16.34_PM.webp" alt="مسجد الهادي" />
 				<div class="map-wrap">
 					<iframe
 						title="خريطة الموقع"
 						loading="lazy"
 						referrerpolicy="no-referrer-when-downgrade"
-						src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3031.839568112931!2d31.3809449!3d30.0174088!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583dcf391971af%3A0xf5b83962553a0494!2z2YLYp9i52Kkg2KfZhNmB2KrYrSAtINmF2LPYrNivINin2YTZhdi02YrYsSDYt9mG2LfYp9mI2Yo!5e1!3m2!1sar!2seg!4v1789748538801!5m2!1sar!2seg"
+						src="https://maps.google.com/maps?q=30.22873,31.36031&amp;hl=ar&amp;z=16&amp;output=embed"
 					></iframe>
 				</div>
 				<div class="center">
-					<a class="gold-btn" href="https://maps.app.goo.gl/ai5ThE9GShmMcssQ9" target="_blank" rel="noopener">الوصول للقاعة</a>
+					<a class="gold-btn" href="https://www.google.com/maps/search/?api=1&amp;query=30.22873,31.36031" target="_blank" rel="noopener">الوصول للمسجد</a>
 				</div>
 			</section>
 
@@ -860,7 +890,7 @@
 				<p class="sign">عصام و زينب</p>
 			</section>
 
-			<footer class="footer">عقد قران عصام و زينب · 5 ديسمبر 2026</footer>
+			<footer class="footer">عقد قران عصام و زينب · الجمعة 18 ديسمبر 2026</footer>
 		</main>
 
 		<button class="fab fab-music" id="musicBtn" type="button" aria-pressed="false" aria-label="تشغيل الموسيقى">
@@ -875,8 +905,9 @@
 			<svg id="iconPause" class="is-hidden" viewBox="0 0 24 24" fill="currentColor"><path d="M7 6h3v12H7zM14 6h3v12h-3z" /></svg>
 		</button>
 
+		<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 		<script>
-			const EVENT = new Date("2026-12-05T20:00:00+03:00");
+			const EVENT = new Date("2026-12-18T20:00:00+03:00");
 			const intro = document.getElementById("intro");
 			const seal = document.getElementById("seal");
 			const song = document.getElementById("song");
@@ -1039,6 +1070,7 @@
 			const form = document.getElementById("rsvp");
 			const formFields = document.getElementById("formFields");
 			const formMsg = document.getElementById("formMsg");
+			emailjs.init({ publicKey: "Gmzibqnp6HqZGci3t" });
 			const saved = localStorage.getItem("ibrahim-shimaa-rsvp");
 			if (saved) {
 				const data = JSON.parse(saved);
@@ -1046,13 +1078,30 @@
 				formMsg.textContent = "تم استلام تأكيد " + data.name + ". شكرًا لمشاركتكم فرحتنا.";
 				formMsg.classList.add("show");
 			}
-			form.addEventListener("submit", (e) => {
+			form.addEventListener("submit", async (e) => {
 				e.preventDefault();
 				const data = Object.fromEntries(new FormData(form).entries());
-				localStorage.setItem("ibrahim-shimaa-rsvp", JSON.stringify(data));
-				formFields.hidden = true;
-				formMsg.textContent = "تم إرسال التأكيد. وجودكم يسعدنا.";
+				const sendBtn = form.querySelector(".send");
+				sendBtn.disabled = true;
+				formMsg.classList.remove("error");
+				formMsg.textContent = "جاري إرسال التأكيد...";
 				formMsg.classList.add("show");
+				try {
+					await emailjs.send("service_6fyw413", "template_xy5a99b", {
+						name: data.name,
+						attend: data.attend,
+						wish: data.wish || "",
+					});
+					localStorage.setItem("ibrahim-shimaa-rsvp", JSON.stringify(data));
+					formFields.hidden = true;
+					formMsg.classList.remove("error");
+					formMsg.textContent = "تم إرسال التأكيد. وجودكم يسعدنا.";
+					formMsg.classList.add("show");
+				} catch (err) {
+					sendBtn.disabled = false;
+					formMsg.textContent = "تعذر إرسال التأكيد. حاول مرة أخرى.";
+					formMsg.classList.add("show", "error");
+				}
 			});
 
 			const musicBtn = document.getElementById("musicBtn");
