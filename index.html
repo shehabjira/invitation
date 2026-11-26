@@ -771,7 +771,7 @@
 
 					<article class="tl">
 						<div class="tl-copy">
-							<time>8:00 مساءً</time>
+							<time>6:20 مساءً</time>
 							<p>وصول الضيوف</p>
 						</div>
 						<div class="tl-art">
@@ -782,18 +782,7 @@
 
 					<article class="tl flip">
 						<div class="tl-copy">
-							<time>8:30 مساءً</time>
-							<p>دخول العروس</p>
-						</div>
-						<div class="tl-art">
-							<img src="assets/WhatsApp_Image_2026-09-08_at_4.52.06_PM-removebg-preview.webp" alt="" />
-						</div>
-						<svg class="bead" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><use href="#bloom" width="18" height="18" /></svg>
-					</article>
-
-					<article class="tl">
-						<div class="tl-copy">
-							<time>9:00 مساءً</time>
+							<time>7:00 مساءً</time>
 							<p>كتب الكتاب</p>
 						</div>
 						<div class="tl-art">
@@ -802,9 +791,9 @@
 						<svg class="bead" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><use href="#bloom" width="18" height="18" /></svg>
 					</article>
 
-					<article class="tl flip">
+					<article class="tl">
 						<div class="tl-copy">
-							<time>9:30 مساءً</time>
+							<time>8:00 مساءً</time>
 							<p>نهاية الحفل</p>
 						</div>
 						<div class="tl-art">
@@ -907,7 +896,7 @@
 
 		<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 		<script>
-			const EVENT = new Date("2026-12-18T20:00:00+03:00");
+			const EVENT = new Date("2026-12-18T18:20:00+02:00");
 			const intro = document.getElementById("intro");
 			const seal = document.getElementById("seal");
 			const song = document.getElementById("song");
@@ -1071,7 +1060,7 @@
 			const formFields = document.getElementById("formFields");
 			const formMsg = document.getElementById("formMsg");
 			emailjs.init({ publicKey: "Gmzibqnp6HqZGci3t" });
-			const saved = localStorage.getItem("ibrahim-shimaa-rsvp");
+			const saved = localStorage.getItem("essam-zainab-rsvp");
 			if (saved) {
 				const data = JSON.parse(saved);
 				formFields.hidden = true;
@@ -1092,7 +1081,7 @@
 						attend: data.attend,
 						wish: data.wish || "",
 					});
-					localStorage.setItem("ibrahim-shimaa-rsvp", JSON.stringify(data));
+					localStorage.setItem("essam-zainab-rsvp", JSON.stringify(data));
 					formFields.hidden = true;
 					formMsg.classList.remove("error");
 					formMsg.textContent = "تم إرسال التأكيد. وجودكم يسعدنا.";
